@@ -1,3 +1,15 @@
+<!-- repository-notice:start -->
+> **本分支简介**：跨平台桌面 AI 助手：多角色对话、工作区、技能、MCP、子智能体与定时任务。
+>
+> **来源**：本仓库分支来自 [sqfcyily/deva](https://github.com/sqfcyily/deva)，小码酱角色提示词注明来源为 [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge)；原作者、贡献者和各第三方署名保留，与模型服务商无默认合作或背书关系。
+>
+> **许可**：主项目沿用 [MIT](LICENSE)，角色素材和第三方依赖按其各自适用许可处理。
+>
+> **免责声明**：工作区工具能读写文件和执行命令，模型与 IM 服务可能接收会话内容；请备份项目、保护凭据并审核操作。检查点的恢复范围有限，不保证模型输出或命令执行结果。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[维护者 GitHub 主页](https://github.com/wuyaomin248-stack)联系。
+<!-- repository-notice:end -->
+
+---
+
 <div align="center">
 
 **简体中文** | [English](README.en.md)
